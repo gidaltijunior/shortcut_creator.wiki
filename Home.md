@@ -5,12 +5,13 @@ Yes. It depends on GTK+3.<br>
 The best way to acquire it for Linux is by following the instruction in this link:<br>
 https://pygobject.readthedocs.io/en/latest/getting_started.html<br>
 
+**IMPORTANT: this application has no effect on Microsoft Windows at all. Maybe you will be able to run it but not to make it work as it was designed to make use of Linux file structure to create desktop and dashboard shortcuts only.**<br>
 For Windows, the best option by far is to use:<br>
 https://sourceforge.net/projects/pygobjectwin32/<br>
 The installer gives you a lot of options and packages. It may be difficult to know what to select.
 Select only the bare minimum: GTK, Pango and I think it is enough. Otherwise, try different selections until you get it.<br>
 
-By the time this application was created and added here in Github, there was no PIP package available for GTK3.<br>
+By the time this application was created and added here in Github, there was no PIP package available for GTK3. Pygobject package is not working as expected as it needs a lot of preconditions to be met in order to fuction well.<br>
 The one available on PIP was only for GTK2.
 
 ### Does this application cost anything?
