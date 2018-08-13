@@ -2,7 +2,7 @@
 ## FAQ (Frequent Asked Questions):
 
 ### How to run this code?
-Download or clone the code, preferably from the releases page (https://github.com/gidaltijunior/headache_diary/releases), extract the code somewhere in your computer, open a terminal/console, go to the place you extracted it and then type:<br>
+Download or clone the code, preferably from the releases page (https://github.com/gidaltijunior/shortcut_creator/releases), extract the code somewhere in your computer, open a terminal/console, go to the place you extracted it and then type:<br>
 * if you are on a Linux computer:<br>
 `python3 shortcutcreator.py`
   * You can also give "execution permission" (chmod +x shortcutcreator.py) to the file and double click it (works on my computer :smile:).
