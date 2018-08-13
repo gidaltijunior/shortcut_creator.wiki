@@ -6,8 +6,6 @@ Download or clone the code, preferably from the releases page (https://github.co
 * if you are on a Linux computer:<br>
 `python3 shortcutcreator.py`
   * You can also give "execution permission" (chmod +x shortcutcreator.py) to the file and double click it (works on my computer :smile:).
-* if you are on a Windows computer:<br>
-`python shortcutcreator.py`
 
 ### Is there any requirement?
 It requires Python (2.7, 3.5 or higher) installed on your computer.<br>
