@@ -1,5 +1,18 @@
 # Welcome to the shortcut_creator wiki!
 ## FAQ (Frequent Asked Questions):
+
+### How to run this code?
+Download or clone the code, preferably from the releases page (https://github.com/gidaltijunior/headache_diary/releases), extract the code somewhere in your computer, open a terminal/console, go to the place you extracted it and then type:<br>
+* if you are on a Linux computer:<br>
+`python3 main.py`
+  * You can also give "execution permission" (chmod +x) to the file and double click it (works on my computer :smile:).
+* if you are on a Windows computer:<br>
+`python main.py`
+
+### Is there any requirement?
+It requires Python (2.7, 3.5 or higher) installed on your computer.<br>
+There is no specific hardware requirement.
+
 ### Does the application have any dependency to run?
 Yes. It depends on GTK+3.<br>
 The best way to acquire it for Linux is by following the instruction in this link:<br>
@@ -11,7 +24,7 @@ https://sourceforge.net/projects/pygobjectwin32/<br>
 The installer gives you a lot of options and packages. It may be difficult to know what to select.
 Select only the bare minimum: GTK, Pango and I think it is enough. Otherwise, try different selections until you get it.<br>
 
-By the time this application was created and added here in Github, there was no PIP package available for GTK3. Pygobject package is not working as expected as it needs a lot of preconditions to be met in order to fuction well.<br>
+By the time this application was created and added here in Github, there was no PIP package available for GTK3. The Pygobject package is not working as expected as it needs a lot of preconditions to be met in order to function well.<br>
 The one available on PIP was only for GTK2.
 
 ### Does this application cost anything?
@@ -22,3 +35,8 @@ If you modify it, you have to distribute it under GPLv3.0 license too.
 
 ### I clicked on Help > About and now I am stuck
 Just press Escape (ESC) button to close the about window.
+
+### I've found a bug!
+Report an issue at the issues tab of Github's project page:<br>
+https://github.com/gidaltijunior/shortcut_creator/issues
+<br>Try to be as detailed as possible.
